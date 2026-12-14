@@ -1,6 +1,6 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
 vendor/
-composer.lock
-dev/
-output/
-.php-cs-fixer.cache
-workflow-remover.py

@@ -1,1 +1,5 @@
-api-token: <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>
+gemini_model_id: auto
+generation_config:
+  temperature: 0.7
+  maxOutputTokens: 2048
+system_instruction: "You are JARVIS. Reply in the user's language, including Tamil and English. Be concise and helpful."
