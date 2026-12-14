@@ -41,7 +41,7 @@ class GeminiAI:
                     params = {"pageToken": data["nextPageToken"]}
                 if not models:
                     raise ValueError("No stable Flash model found. Set GEMINI_MODEL explicitly.")
-                self.model_id = max(models, key=lambda m: (tuple(map(int, m.split("-")[1].split("."))), m.endswith("-lite")))
+                self.model_id = max(models, key=lambda m: (tuple(map(int, m.split("-")[1].split("."))), not m.endswith("-lite")))
             if not re.fullmatch(r"[a-zA-Z0-9._-]+", self.model_id):
                 raise ValueError("Invalid model identifier")
             for attempt in range(3):

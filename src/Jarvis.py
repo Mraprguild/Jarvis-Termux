@@ -7,7 +7,7 @@ from Manager.ChatManager import ChatManager
 async def main():
     load_dotenv(Path(__file__).resolve().parents[1] / ".env")
     chat = ChatManager()
-    print("MRAPRGUILD JARVIS v2.0 | [0] Voice [1] Text")
+    print("MRAPRGUILD JARVIS v2.1.0 | [0] Voice [1] Text")
     mode = input("Mode: ").strip()
     while mode not in ("0", "1"):
         mode = input("Choose 0 or 1: ").strip()
