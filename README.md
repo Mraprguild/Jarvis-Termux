@@ -1,4 +1,4 @@
-# MRAPRGUILD Jarvis-Termux v2.1.0
+# MRAPRGUILD Jarvis-Termux v2.1.1
 
 Python migration of [Amitminer/Jarvis-Termux](https://github.com/Amitminer/Jarvis-Termux), MIT licensed. Original PHP source remains in src and the previous PHP configuration is preserved in legacy-php.
 
@@ -29,4 +29,6 @@ PYTHONPATH=src .venv/bin/python -m unittest discover -s tests
 Live API and Android voice testing require a real key and device. Original MIT LICENSE retained.
 
 ## v2.1.0
-Automatic selection now prefers full Flash over Flash-Lite at the same version. Gemini 3.8 Flash can be selected explicitly with GEMINI_MODEL=gemini-3.8-flash if available to your API key.
+Automatic selection now prefers full Flash over Flash-Lite at the same version. Use GEMINI_MODEL=auto to discover available models.
+
+Model fallback does not guarantee free-tier eligibility. Keep billing disabled if you require free-only usage.
